@@ -18,6 +18,14 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play SVG Circle Designer](https://bishoyisantosh.github.io/daily-programs/2026-12-19/html-svg-circle.html) — Adjust a vector circle radius and observe its area.
 - [Play Fragment Link Navigator](https://bishoyisantosh.github.io/daily-programs/2026-12-19/html-fragment-links.html) — Connect in-page links to matching section IDs.
 
+## 20 December 2026
+
+- [Play Label Target Trainer](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-label-target.html) — Connect a form label to the correct input ID.
+- [Play Option Group Organizer](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-option-groups.html) — Organize a course selector with optgroup labels.
+- [Play Ordered List Numbering](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-list-numbering.html) — Explore start and reversed attributes on an ordered list.
+- [Play Meter Threshold Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-meter-threshold.html) — Explore how meter thresholds communicate a measured value.
+- [Play Table Header Scope Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-table-headers.html) — Choose how table headers describe rows and columns.
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
