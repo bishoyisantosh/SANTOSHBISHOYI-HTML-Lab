@@ -26,6 +26,14 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Meter Threshold Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-meter-threshold.html) — Explore how meter thresholds communicate a measured value.
 - [Play Table Header Scope Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-20/html-table-headers.html) — Choose how table headers describe rows and columns.
 
+## 21 December 2026
+
+- [Play Native Dialog Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-dialog-modal.html) — Open and close a native modal and compare backdrop behavior.
+- [Play Fieldset Access Switch](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-fieldset-disable.html) — Observe how disabling a fieldset disables its nested form controls.
+- [Play Datalist Suggestion Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-datalist-suggestions.html) — Use a native datalist to suggest values while allowing custom text.
+- [Play Box Model Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-box-sizing.html) — Compare content-box and border-box using a live width measurement.
+- [Play Native Output Calculator](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-form-output.html) — Connect two numeric inputs to a native output element.
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
