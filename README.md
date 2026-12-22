@@ -34,6 +34,14 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Box Model Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-box-sizing.html) — Compare content-box and border-box using a live width measurement.
 - [Play Native Output Calculator](https://bishoyisantosh.github.io/daily-programs/2026-12-21/html-form-output.html) — Connect two numeric inputs to a native output element.
 
+## 22 December 2026
+
+- [Play Date Constraint Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-date-limits.html) — Test min and max constraints on a native date input.
+- [Play Radio Group Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-radio-names.html) — See how equal or different name attributes affect radio-button choice.
+- [Play Range Step Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-range-step.html) — Explore the step attribute and snapping behavior of a range control.
+- [Play Text Whitespace Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-white-space.html) — Compare normal, pre-wrap and pre-line for spaces and line breaks.
+- [Play CSS Variable Color Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-css-variable.html) — Change a CSS custom property to update multiple styled components.
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
