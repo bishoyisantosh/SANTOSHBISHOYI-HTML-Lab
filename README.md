@@ -42,6 +42,14 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Text Whitespace Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-white-space.html) — Compare normal, pre-wrap and pre-line for spaces and line breaks.
 - [Play CSS Variable Color Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-22/html-css-variable.html) — Change a CSS custom property to update multiple styled components.
 
+## 26 December 2026
+
+- [Play Pattern Match Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-pattern-constraint.html) — Test how an HTML pattern constrains a fictional classroom device code.
+- [Play Template Card Workshop](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-template-clone.html) — Clone a native HTML template to create a set of classroom item cards.
+- [Play CSS Specificity Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-selector-specificity.html) — Compare element, class and ID selector priority on a sample notice.
+- [Play Multi Select Equipment Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-multiple-select.html) — Choose several items in a native select and inspect the selected values.
+- [Play Logical Direction Layout](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-logical-direction.html) — Explore how dir and logical CSS change inline start and end in a notice.
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
