@@ -50,6 +50,14 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 - [Play Multi Select Equipment Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-multiple-select.html) — Choose several items in a native select and inspect the selected values.
 - [Play Logical Direction Layout](https://bishoyisantosh.github.io/daily-programs/2026-12-26/html-logical-direction.html) — Explore how dir and logical CSS change inline start and end in a notice.
 
+## 27 December 2026
+
+- [Play Mixed Checkbox Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-27/html-checkbox-mixed.html) — Explore the checked and indeterminate states of a native checkbox.
+- [Play Aspect Ratio Frame](https://bishoyisantosh.github.io/daily-programs/2026-12-27/html-aspect-ratio.html) — Explore CSS aspect-ratio using a responsive colored rectangle.
+- [Play Sticky Header Scroll Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-27/html-sticky-header.html) — See how position: sticky keeps a header visible inside a scrollable panel.
+- [Play Form Button Behavior Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-27/html-button-type.html) — Compare native submit, reset and ordinary button behavior without sending anything.
+- [Play Overflow Panel Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-27/html-overflow-scroll.html) — Compare visible text wrapping with a constrained panel that scrolls or clips long content.
+
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
