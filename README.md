@@ -61,3 +61,12 @@ Interactive HTML learning practicals by Santosh Bishoyi. Change inputs and explo
 ## Local use
 
 Open `index.html` in a browser to explore the interactive labs. Each practical is a self-contained HTML page.
+
+
+## 28 December 2026
+
+- [Play CSS Grid Area Mapper](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-css-grid-area-mapper.html)
+- [Play Color Input Palette](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-color-input-palette.html)
+- [Play Details Accordion Builder](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-details-accordion-builder.html)
+- [Play Keyboard Key Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-keyboard-key-inspector.html)
+- [Play SVG ViewBox Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-svg-viewbox-explorer.html)
