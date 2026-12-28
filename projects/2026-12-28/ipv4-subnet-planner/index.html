@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPv4 Subnet Planner | IT Support Lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:1rem/1.45 system-ui,sans-serif;color:#e7edf6;background:#0e1728} main{max-width:57rem;margin:0 auto;padding:clamp(1rem,4vw,3rem)}header{margin-bottom:1.5rem}h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.15;margin:.4rem 0}.tag{color:#9ce2db;letter-spacing:.12em;text-transform:uppercase;font-weight:700;font-size:.8rem}.panel{padding:clamp(1rem,3vw,1.8rem);background:#18263a;border:1px solid #42546a;border-radius:1rem}label{display:block;font-weight:700;margin-bottom:.5rem}.controls{display:flex;flex-wrap:wrap;gap:.7rem}input{min-width:12rem;flex:1;font:inherit;border:2px solid #7b9aa9;border-radius:.6rem;background:#0e1728;color:white;padding:.75rem}button{min-height:44px;background:#8fe6d9;color:#102130;font:inherit;font-weight:700;border:0;border-radius:.6rem;padding:.75rem 1.2rem;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #f7cf73;outline-offset:3px}.hint{color:#b9c7d5;font-size:.9rem}#message{color:#ffb7bb;min-height:1.4em}dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin:1rem 0}dl div{background:#0e1728;border-radius:.7rem;padding:.85rem;min-width:0}dt{font-size:.82rem;color:#b9c7d5}dd{margin:.2rem 0 0;font:700 clamp(1rem,2.5vw,1.25rem)/1.3 ui-monospace,monospace;overflow-wrap:anywhere}footer{margin-top:1.2rem;color:#b9c7d5;font-size:.9rem}@media(max-width:430px){dl{grid-template-columns:1fr}.controls{display:grid}input{width:100%;min-width:0}}[hidden]{display:none!important}
+</style></head>
+<body><main><header><div class="tag">Network fundamentals · offline lab</div><h1>IPv4 Subnet Planner</h1><p>Understand network boundaries and usable addresses without sending any data across the internet.</p></header>
+<section class="panel">
+<form id="subnet-form" novalidate><label for="cidr">IPv4 address / CIDR prefix</label><div class="controls"><input id="cidr" value="192.168.10.34/27" spellcheck="false" autocomplete="off" aria-describedby="hint"><button type="submit">Calculate subnet</button></div><p class="hint" id="hint">Example: 192.168.10.34/27. Prefix range 0–32.</p></form>
+<p id="message" role="alert"></p>
+<div id="results" aria-live="polite" aria-atomic="true" hidden>
+<dl><div><dt>Entered address</dt><dd id="normalized"></dd></div><div><dt>Network / prefix</dt><dd id="network"></dd></div><div><dt>Subnet mask</dt><dd id="mask"></dd></div><div><dt>Broadcast</dt><dd id="broadcast"></dd></div><div><dt>First usable address</dt><dd id="firstUsable"></dd></div><div><dt>Last usable address</dt><dd id="lastUsable"></dd></div><div><dt>Total addresses</dt><dd id="addresses"></dd></div><div><dt>Usable hosts</dt><dd id="usable"></dd></div></dl><p id="note"></p></div>
+<noscript>JavaScript is required for calculations.</noscript>
+</section><footer>Synthetic educational exercise. This tool does not probe networks or make routing changes.</footer></main><script src="subnet.js"></script></body></html>
