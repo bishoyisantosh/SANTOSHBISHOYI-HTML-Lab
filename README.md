@@ -70,3 +70,12 @@ Open `index.html` in a browser to explore the interactive labs. Each practical i
 - [Play Details Accordion Builder](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-details-accordion-builder.html)
 - [Play Keyboard Key Inspector](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-keyboard-key-inspector.html)
 - [Play SVG ViewBox Explorer](https://bishoyisantosh.github.io/daily-programs/2026-12-28/html-svg-viewbox-explorer.html)
+
+
+## 29 December 2026
+
+- [Play Picture Source Selector](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-picture-source-selector.html) — Switch a responsive picture source and inspect the matching media query.
+- [Play Meter and Progress Dashboard](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-meter-progress-dashboard.html) — Compare a measured value with task completion progress.
+- [Play Table Header Scope Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-table-scope-association.html) — Inspect row and column header scope in an accessible marks table.
+- [Play Responsive Clamp Type Scale](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-clamp-type-scale.html) — Adjust minimum, preferred and maximum sizes for fluid typography.
+- [Play Custom Validity Form Coach](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-custom-validity-form.html) — Use setCustomValidity and reportValidity for a device code.
