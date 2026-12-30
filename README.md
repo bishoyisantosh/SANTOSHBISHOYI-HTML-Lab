@@ -79,3 +79,11 @@ Open `index.html` in a browser to explore the interactive labs. Each practical i
 - [Play Table Header Scope Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-table-scope-association.html) — Inspect row and column header scope in an accessible marks table.
 - [Play Responsive Clamp Type Scale](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-clamp-type-scale.html) — Adjust minimum, preferred and maximum sizes for fluid typography.
 - [Play Custom Validity Form Coach](https://bishoyisantosh.github.io/daily-programs/2026-12-29/html-custom-validity-form.html) — Use setCustomValidity and reportValidity for a device code.
+
+
+## 30 December 2026
+- [Play FormData Serializer Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-formdata-serializer.html) — Serialize form fields, including repeated selections.
+- [Play CSS Scroll Snap Gallery](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-scroll-snap-gallery.html) — Change snap alignment in a horizontally scrolling gallery.
+- [Play Intersection Visibility Meter](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-intersection-visibility-meter.html) — Explore visibility thresholds and a progress indicator.
+- [Play Intl Date and Time Zone Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-intl-date-time-zone.html) — Format a timestamp with locale and time-zone choices.
+- [Play CSS Feature Support Checker](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-css-supports-checker.html) — Test CSS declarations and decide when a fallback is needed.
