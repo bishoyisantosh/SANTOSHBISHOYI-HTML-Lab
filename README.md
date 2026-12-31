@@ -87,3 +87,11 @@ Open `index.html` in a browser to explore the interactive labs. Each practical i
 - [Play Intersection Visibility Meter](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-intersection-visibility-meter.html) — Explore visibility thresholds and a progress indicator.
 - [Play Intl Date and Time Zone Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-intl-date-time-zone.html) — Format a timestamp with locale and time-zone choices.
 - [Play CSS Feature Support Checker](https://bishoyisantosh.github.io/daily-programs/2026-12-30/html-css-supports-checker.html) — Test CSS declarations and decide when a fallback is needed.
+
+## 31 December 2026
+
+- [Play Container Query Studio](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-container-query-studio.html) — Adjust a responsive container threshold and inspect card layout changes.
+- [Play Dialog Focus Return Lab](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-dialog-focus-return.html) — Open a native dialog and verify the opener regains focus after close.
+- [Play Custom Element Attribute Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-custom-element-attributes.html) — Change component attributes and inspect reflected custom-element state.
+- [Play Drag-and-Drop Order Board](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-drag-drop-order-board.html) — Reorder fictional tasks and inspect the new sequence.
+- [Play Image Decode Monitor](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-image-decode-monitor.html) — Inspect image load and decode dimensions from a generated local SVG.
