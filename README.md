@@ -95,3 +95,12 @@ Open `index.html` in a browser to explore the interactive labs. Each practical i
 - [Play Custom Element Attribute Desk](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-custom-element-attributes.html) — Change component attributes and inspect reflected custom-element state.
 - [Play Drag-and-Drop Order Board](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-drag-drop-order-board.html) — Reorder fictional tasks and inspect the new sequence.
 - [Play Image Decode Monitor](https://bishoyisantosh.github.io/daily-programs/2026-12-31/html-image-decode-monitor.html) — Inspect image load and decode dimensions from a generated local SVG.
+
+
+## 1 January 2027
+
+- [Play CSS Subgrid Layout Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-css-subgrid-layout-lab.html) — Compare parent grid tracks with nested subgrid alignment.
+- [Play Popover Interaction Workshop](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-popover-interaction-workshop.html) — Open and inspect a native browser popover.
+- [Play CSS :has Selector Inspector](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-css-has-selector-inspector.html) — Style a parent based on a child checkbox.
+- [Play Text Fragment Highlighter](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-text-fragment-highlighter.html) — Count phrase matches in a sample paragraph.
+- [Play Web Share Capability Desk](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-web-share-capability-desk.html) — Check browser support without sharing data.
