@@ -104,3 +104,12 @@ Open `index.html` in a browser to explore the interactive labs. Each practical i
 - [Play CSS :has Selector Inspector](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-css-has-selector-inspector.html) — Style a parent based on a child checkbox.
 - [Play Text Fragment Highlighter](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-text-fragment-highlighter.html) — Count phrase matches in a sample paragraph.
 - [Play Web Share Capability Desk](https://bishoyisantosh.github.io/daily-programs/2027-01-01/html-web-share-capability-desk.html) — Check browser support without sharing data.
+
+
+## 2 January 2027
+
+- [Play SVG Path Command Studio](https://bishoyisantosh.github.io/daily-programs/2027-01-02/html-svg-path-command-studio.html) — Edit SVG path commands and inspect a live drawing.
+- [Play CSS Grid Auto-fit Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/html-css-grid-auto-fit-lab.html) — Change the minimum card width and observe responsive grid columns.
+- [Play Inputmode Keyboard Guide](https://bishoyisantosh.github.io/daily-programs/2027-01-02/html-inputmode-keyboard-guide.html) — Compare mobile keyboard hints for common input types.
+- [Play Time Datetime Inspector](https://bishoyisantosh.github.io/daily-programs/2027-01-02/html-time-datetime-inspector.html) — Compare a human-readable date with its machine-readable datetime value.
+- [Play Fieldset Radio Group Lab](https://bishoyisantosh.github.io/daily-programs/2027-01-02/html-fieldset-radio-group-lab.html) — Build a single-choice group and inspect accessible labels.
